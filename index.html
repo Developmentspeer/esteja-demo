@@ -422,7 +422,8 @@ window.ESTJ_ROOM = "psmmc-demo";
       onSnapshot(cb, err){ return col.onSnapshot(s => { const docs = s.docs.map(d => ({ id: d.id, data: () => dec(d) }));
         cb({ docs, metadata: { fromCache: false }, size: docs.length, empty: !docs.length }); }, err); } }; }
   };
-  window.claude = { use: async k => k === "db" ? db : null };
+  const downloads = { async save(o){ const a=document.createElement("a"); a.href=URL.createObjectURL(o.data); a.download=o.filename||"file"; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),4000); } };
+  window.claude = { use: async k => k === "db" ? db : (k === "downloads" ? downloads : null) };
   /* each device's phone shows only its own messages */
   window.ESTJ_MINE = function(m){
     try{
