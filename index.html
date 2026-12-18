@@ -479,7 +479,7 @@ const I = {
     fields:{ack:"الإقرار بالتنبيه",nid:"رقم الهوية أو الإقامة",name:"الاسم الكامل",mobile:"رقم الجوال",otp:"التحقق من الجوال",pname:"اسم المريض / المراجع",relation:"صلة القرابة",mrn:"الرقم الطبي",age:"العمر",gender:"الجنس",visit:"وضع ومكان المريض",ward:"القسم أو الجناح",room:"رقم الغرفة",dept:"القسم",clinic:"العيادة أو الوحدة",date:"تاريخ الواقعة",time:"الوقت",type:"نوع الطلب",cat:"التصنيف",sub:"التصنيف الفرعي",role:"صفة الشخص المعني",desc:"وصف الموضوع",files:"المرفقات",pledge:"الإقرار والتعهد"},
     doneT:"تم استلام طلبك.", doneP:"أرسلنا رقم التذكرة إلى جوالك. طلبك تحت الإجراء ويُعالج خلال 3 أيام عمل. احتفظ بالرقم أو نزّل رمز QR للمتابعة.", track:"متابعة التذكرة", newReq:"رفع طلب جديد",
     tNo:"رقم التذكرة", tReq:"مقدم الطلب", tTopic:"الموضوع", tDept:"القسم", tInc:"تاريخ الواقعة", tCreated:"تاريخ ووقت الرفع", tStatus:"الحالة", dlQR:"تنزيل رمز QR", platform:"منصة استجابة",
-    trTitle:"متابعة تذكرة", trIntro:"أدخل رقم التذكرة ورقم جوالك المسجل، وسيصلك رمز تحقق قبل عرض التذكرة.", trId:"رقم التذكرة", trIdPh:"مثال: R-482915", trMob:"رقم الجوال المسجل", trGo:"أرسل رمز التحقق", trOr:"أو ارفع صورة رمز QR الخاص بالتذكرة", trReading:"جارٍ قراءة الرمز…", trQrOk:"تمت قراءة الرقم من الصورة. أدخل رقم جوالك.", trQrFail:"لم نتمكن من قراءة رمز QR. جرّب صورة أوضح أو أدخل الرقم يدوياً.",
+    trTitle:"متابعة تذكرة", trIntro:"أدخل رقم التذكرة ورقم جوالك المسجل، وسيصلك رمز تحقق قبل عرض التذكرة.", trId:"رقم التذكرة", trIdPh:"مثال: R-2026-000123", trMob:"رقم الجوال المسجل", trGo:"أرسل رمز التحقق", trOr:"أو ارفع صورة رمز QR الخاص بالتذكرة", trReading:"جارٍ قراءة الرمز…", trQrOk:"تمت قراءة الرقم من الصورة. أدخل رقم جوالك.", trQrFail:"لم نتمكن من قراءة رمز QR. جرّب صورة أوضح أو أدخل الرقم يدوياً.",
     trNotFound:"لم نجد تذكرة بهذا الرقم. تأكد من الرقم كما وصلك في الرسالة.", trMobErr:"رقم الجوال لا يطابق المسجل في التذكرة.", trOtpSent:"أرسلنا رمز تحقق إلى جوالك المسجل. أدخله لعرض التذكرة.", trOtp:"رمز التحقق", trVerify:"تحقق وعرض التذكرة", trOtpBad:"الرمز غير صحيح.", trAuto:"فُتح الرقم من الرابط المرسل لجوالك. أدخل جوالك للتحقق.", trOther:"عرض تذكرة أخرى", trLegacy:(o)=>`الرقم القديم ${o} أصبح بهذا الرقم الجديد.`,
     path:"مسار الطلب", reply:"رد المستشفى", satQ:"هل كان الرد مُرضياً؟", comment:"تعليق", yesOk:"نعم، مُرضٍ", noOk:"لا، غير مُرضٍ", reopenUntil:"إذا اخترت «غير مُرضٍ» يمكنك إعادة فتح الطلب حتى", reopen:"إعادة فتح الطلب", rated:"تقييمك:", ratedOk:"الرد مُرضٍ", ratedNo:"الرد غير مُرضٍ", thanks:"شكراً لتقييمك", restoredT:"استعدنا ما أدخلته سابقاً في هذه الصفحة.", restoredFiles:"المرفقات تحتاج إعادة اختيار.", restoredOk:"متابعة", restoredClear:"البدء من جديد", chgT:"تعديل أو إلغاء الطلب", chgP:"يمكنك إضافة معلومات أو مرفقات تتعلق بنفس الطلب، أو إلغاؤه قبل إغلاقه.", addInfo:"إضافة معلومات أو مرفقات", cancelReq:"إلغاء الطلب",
     addHint:"للإضافة فقط على نفس الطلب. أي تغيير في القسم أو التاريخ أو اسم الشخص أو بيانات جوهرية أخرى يُعد طلباً جديداً منفصلاً.", newReqLink:"رفع طلب جديد", addInfoL:"المعلومات الإضافية", addFilesL:"مرفقات إضافية", reasonL:"سبب التعديل", reasonPh:"مثال: تذكرت تفاصيل إضافية", sendAdd:"إرسال الإضافة", cancelBtn:"تراجع",
@@ -520,7 +520,7 @@ const I = {
     fields:{ack:"Notice confirmation",nid:"ID or Iqama number",name:"Full name",mobile:"Mobile number",otp:"Mobile verification",pname:"Patient / visitor name",relation:"Relationship",mrn:"MRN",age:"Age",gender:"Sex",visit:"Status and location",ward:"Ward",room:"Room number",dept:"Department",clinic:"Clinic or unit",date:"Incident date",time:"Time",type:"Request type",cat:"Category",sub:"Sub-category",role:"Role of the person involved",desc:"Description",files:"Attachments",pledge:"Declaration"},
     doneT:"Your request has been received.", doneP:"We sent the ticket number to your mobile. Your request is being processed and will be handled within 3 working days. Keep the number or download the QR code to track it.", track:"Track ticket", newReq:"Submit another request",
     tNo:"Ticket No.", tReq:"Submitted by", tTopic:"Subject", tDept:"Department", tInc:"Incident date", tCreated:"Submitted on", tStatus:"Status", dlQR:"Download QR code", platform:"Esteja Platform",
-    trTitle:"Track a ticket", trIntro:"Enter your ticket number and registered mobile. We will send a verification code before showing the ticket.", trId:"Ticket number", trIdPh:"e.g. R-482915", trMob:"Registered mobile number", trGo:"Send verification code", trOr:"Or upload a photo of your ticket's QR code", trReading:"Reading the code…", trQrOk:"Ticket number read from the image. Enter your mobile number.", trQrFail:"We couldn't read the QR code. Try a clearer photo or type the number.",
+    trTitle:"Track a ticket", trIntro:"Enter your ticket number and registered mobile. We will send a verification code before showing the ticket.", trId:"Ticket number", trIdPh:"e.g. R-2026-000123", trMob:"Registered mobile number", trGo:"Send verification code", trOr:"Or upload a photo of your ticket's QR code", trReading:"Reading the code…", trQrOk:"Ticket number read from the image. Enter your mobile number.", trQrFail:"We couldn't read the QR code. Try a clearer photo or type the number.",
     trNotFound:"No ticket found with this number. Check it against the SMS you received.", trMobErr:"The mobile number does not match this ticket.", trOtpSent:"We sent a code to your registered mobile. Enter it to view the ticket.", trOtp:"Verification code", trVerify:"Verify and show ticket", trOtpBad:"Incorrect code.", trAuto:"Number filled in from the link sent to your mobile. Enter your mobile to verify.", trOther:"View another ticket", trLegacy:(o)=>`Old number ${o} now has this new number.`,
     path:"Progress", reply:"Hospital's reply", satQ:"Was the reply satisfactory?", comment:"Comment", yesOk:"Yes, satisfied", noOk:"No, not satisfied", reopenUntil:"If you choose \"not satisfied\" you can reopen the request until", reopen:"Reopen request", rated:"Your rating:", ratedOk:"Satisfied", ratedNo:"Not satisfied", thanks:"Thank you for your feedback", restoredT:"We restored what you entered earlier on this page.", restoredFiles:"Please re-attach any files.", restoredOk:"Continue", restoredClear:"Start over", chgT:"Add to or cancel this request", chgP:"You can add information or attachments related to this same request, or cancel it before it is closed.", addInfo:"Add information or attachments", cancelReq:"Cancel request",
     addHint:"Additions only. Any change to the department, date, person's name or other key details counts as a new, separate request.", newReqLink:"Submit a new request", addInfoL:"Additional information", addFilesL:"Additional attachments", reasonL:"Reason for the change", reasonPh:"e.g. I remembered more details", sendAdd:"Send addition", cancelBtn:"Back",
@@ -633,15 +633,18 @@ function bdLeft(due){ if(!due) return null; const end=new Date(due), x=now(); if
 const isLate = t => t.dueAt && !isEnded(t) && now()>new Date(t.dueAt);
 function dueLabel(t){ if(!t.dueAt || isEnded(t)) return ""; const l=bdLeft(t.dueAt); return l<0 ? `<span class="pill late">متأخرة</span>` : `<span class="tag">متبقي ${l} يوم عمل</span>`; }
 
-/* ---------- ticket numbers: PREFIX-123456 (letter(s) of the facility + 6 digits); older formats still resolve ---------- */
-const ID_RE = /^([A-Z]{1,3})-?(\d{6})$/;
+/* ---------- ticket numbers: PREFIX-YEAR-000123 (facility letter(s), year, serial restarting each year); older formats still resolve ---------- */
+const ID_RE = /^([A-Z]{1,3})-?(\d{4})-?(\d{6})$/;
+const PREV_RE = /^([A-Z]{1,3})-?(\d{6})$/;
 const OLD_RE = /^([A-Z]{1,3})-?([2-9A-HJ-NP-Z]{5})$/;
-const isNewId = id => /^[A-Z]{1,3}-\d{6}$/.test(id||"");
-function normId(s){ const x=String(s||"").toUpperCase().replace(/[\s_]/g,"").replace(/[–—]/g,"-").replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d)); let m=x.match(ID_RE); if(m) return `${m[1]}-${m[2]}`; m=x.match(OLD_RE); if(m) return `${m[1]}-${m[2]}`; m=x.match(/^EST-?(\d{8})-?(\d{4})$/); return m?`EST-${m[1]}-${m[2]}`:x; }
-const TID_SRC = "[A-Za-z]{1,3}-\\d{6}|[A-Za-z]{1,3}-[2-9A-HJ-NP-Za-hj-np-z]{5}|EST-\\d{8}-\\d{4}";
-function idFromText(txt){ const s=String(txt||""); let m=s.match(new RegExp("#t-("+TID_SRC+")")); if(m) return normId(m[1]); m=s.toUpperCase().match(/\b([A-Z]{1,3}-?\d{6})\b/)||s.toUpperCase().match(/\b([A-Z]{1,3}-?[2-9A-HJ-NP-Z]{5})\b/); return m?normId(m[1]):null; }
+const isNewId = id => /^[A-Z]{1,3}-\d{4}-\d{6}$/.test(id||"");
+function normId(s){ const x=String(s||"").toUpperCase().replace(/[\s_]/g,"").replace(/[–—]/g,"-").replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d)); let m=x.match(ID_RE); if(m) return `${m[1]}-${m[2]}-${m[3]}`; m=x.match(PREV_RE); if(m) return `${m[1]}-${m[2]}`; m=x.match(OLD_RE); if(m) return `${m[1]}-${m[2]}`; m=x.match(/^EST-?(\d{8})-?(\d{4})$/); return m?`EST-${m[1]}-${m[2]}`:x; }
+const TID_SRC = "[A-Za-z]{1,3}-\\d{4}-\\d{6}|[A-Za-z]{1,3}-\\d{6}|[A-Za-z]{1,3}-[2-9A-HJ-NP-Za-hj-np-z]{5}|EST-\\d{8}-\\d{4}";
+function idFromText(txt){ const s=String(txt||""); let m=s.match(new RegExp("#t-("+TID_SRC+")")); if(m) return normId(m[1]); m=s.toUpperCase().match(/\b([A-Z]{1,3}-?\d{4}-?\d{6})\b/)||s.toUpperCase().match(/\b([A-Z]{1,3}-?\d{6})\b/)||s.toUpperCase().match(/\b([A-Z]{1,3}-?[2-9A-HJ-NP-Z]{5})\b/); return m?normId(m[1]):null; }
 const findTicket = id => { const n=normId(id); return S.tickets.find(x=>x.id===n) || S.tickets.find(x=>(x.legacyIds||[]).includes(n)) || null; };
-function legacyNewId(old,prefix){ let h=0; for(const ch of old) h=(h*131+ch.charCodeAt(0))%1000000; return `${prefix}-${String(h).padStart(6,"0")}`; }
+function seqId(prefix,year,skip){ const head=`${prefix}-${year}-`; let mx=0; const see=id=>{ if(typeof id==="string" && id.startsWith(head)){ const n=+id.slice(head.length); if(n>mx) mx=n; } };
+  S.tickets.forEach(x=>{ see(x.id); (x.legacyIds||[]).forEach(see); }); (S.drafts||[]).forEach(d=>see(d.id)); (skip||[]).forEach(see);
+  return n=>`${head}${String(mx+n).padStart(6,"0")}`; }
 
 /* ---------- Arabic name matching ---------- */
 const STOP = new Set(["د","دكتور","الدكتور","دكتوره","الدكتوره","ا","أ","استاذ","الاستاذ","بن","بنت","ابن","عبد","dr","mr","ms"]);
@@ -692,9 +695,10 @@ async function saveSettings(patch,what){ const next={...S.settings,...patch}; if
   if(S.db){ S.settings=next; applyDir(); applyBrand(); await S.db.doc("config/settings").set(next); } else { S.settings=next; persist(); applyDir(); applyBrand(); render(); } }
 /* old-format numbers (R-7KQ3P, EST-20261103-9265) move to the new format once; the old number stays searchable */
 async function migrateIds(){
-  for(const tk of S.tickets.filter(x=>!isNewId(x.id))){
-    const h=hospital(tk.hospital); let nid=legacyNewId(tk.id,h.prefix||"E"), k=0;
-    while(S.tickets.some(x=>x.id===nid && !(x.legacyIds||[]).includes(tk.id)) && k<20){ nid=legacyNewId(tk.id+"#"+(++k),h.prefix||"E"); }
+  const taken=[];
+  for(const tk of S.tickets.filter(x=>!isNewId(x.id)).sort((a,b)=>String(a.createdAt).localeCompare(String(b.createdAt)))){
+    const h=hospital(tk.hospital), yr=new Date(tk.createdAt||Date.now()).getFullYear(), next=seqId(h.prefix||"E",yr,taken); let nid=next(1), k=1;
+    while(S.tickets.some(x=>x.id===nid) && k<50){ nid=next(++k); } taken.push(nid);
     const x=await getTicket(tk.id); if(!x) continue;
     const y={...x,id:nid,legacyIds:[...(x.legacyIds||[]),tk.id]}; y.events=[...y.events,{at:new Date().toISOString(),by:"النظام",action:"توحيد رقم التذكرة",note:`الرقم السابق ${tk.id} أصبح ${nid}.`,public:false}];
     await saveTicket(y); await deleteTicket(tk.id);
@@ -1246,7 +1250,8 @@ function bindClient(){
   $("#w_change")?.addEventListener("click",()=>{ readClient(); W.verified=false; W.otpSent=null; render(); $("#w_mobile")?.focus(); });
 }
 async function newTicketId(prefix){
-  for(let i=0;i<20;i++){ const n=crypto.getRandomValues(new Uint32Array(1))[0]%900000+100000; const id=`${prefix}-${n}`; if(!findTicket(id) && !(await getTicket(id)) && !(await getDraft(id))) return id; }
+  const next=seqId(prefix,now().getFullYear());
+  for(let i=1;i<=50;i++){ const id=next(i); if(!findTicket(id) && !(await getTicket(id)) && !(await getDraft(id))) return id; }
   throw new Error("id");
 }
 async function saveDraftNow(){
@@ -1435,20 +1440,12 @@ function vLogin(app){
       <h1>دخول الموظفين</h1>
       ${nextId?`<div class="alert info"><span class="ico">i</span><div>سجّل الدخول لفتح التذكرة <b class="mono">${esc(nextId)}</b>.</div></div>`:""}
       <label class="f">الرقم الوظيفي أو الإيميل<input type="text" id="lg_id" dir="ltr" value="${esc(LG.id)}" autocomplete="username"></label>
-      <label class="f">كلمة المرور<input type="password" id="lg_pw" dir="ltr" autocomplete="current-password"><small>في التجربة كلمة المرور لكل الحسابات: <b class="mono">${DEMO_PW}</b></small></label>
+      <label class="f">كلمة المرور<input type="password" id="lg_pw" dir="ltr" autocomplete="current-password"></label>
       ${LG.err?`<p class="err">${esc(LG.err)}</p>`:""}
       <div class="row"><button class="btn pri" id="lg_go" type="button" style="min-width:140px">دخول</button><a class="btn" href="#client">رجوع لرفع طلب</a></div>
       <p class="small muted">المراجعون لا يحتاجون تسجيل دخول. يرفعون الطلب ويتابعونه بالتحقق من الجوال.</p>
     </div>
-    <div class="panel stack"><div class="row" style="justify-content:space-between"><h2>الحسابات التجريبية</h2><button class="btn sm" id="lg_all" type="button">${LG.showAll?"عرض الحسابات الرئيسية":"عرض كل الحسابات ("+A.length+")"}</button></div>
-      <p class="small muted">اضغط على حساب لتعبئة رقمه، ثم اكتب كلمة المرور. ★ = إيميل حقيقي تصله الإشعارات فعلياً.</p>
-      <div class="grid2">
-        <label class="f">منسق قسم <small>(${coords.length}) يعينه رئيس القسم</small><select id="lg_coord"><option value="">اختر القسم ومنسقه…</option>${coords.map(optOf).join("")}</select></label>
-        <label class="f">رئيس قسم <small>(${heads.length})</small><select id="lg_head"><option value="">اختر القسم ورئيسه…</option>${heads.map(optOf).join("")}</select></label>
-      </div>
-      <div id="lg_selcard"></div>
-      ${order.map(r=>{ const L=pick.filter(a=>a.role===r); return L.length?`<h3>${esc(r==="coord"?"المنسق العام":ROLE_LB[r])}</h3><div class="acc-grid">${L.map(card).join("")}</div>`:""; }).join("")}
-    </div></section>`;
+    </section>`;
   const go=()=>{ const id=$("#lg_id").value.trim().toLowerCase(), pw=$("#lg_pw").value;
     const a=A.find(x=>x.id.toLowerCase()===id) || A.find(x=>x.email && x.email===id);
     if(!a){ LG.id=$("#lg_id").value; LG.err="لم نجد حساباً بهذا الرقم أو الإيميل."; return render(); }
@@ -1458,11 +1455,6 @@ function vLogin(app){
     location.hash = nx && !["#login","#client","#track","#"].includes(nx) ? nx : "#"+first; parseHash(); applyBrand(); render(); };
   $("#lg_go").addEventListener("click",go);
   $("#lg_pw").addEventListener("keydown",e=>{ if(e.key==="Enter") go(); });
-  $("#lg_all").addEventListener("click",()=>{ LG.showAll=!LG.showAll; render(); });
-  ["#lg_coord","#lg_head"].forEach(s=>$(s).addEventListener("change",e=>{ const a=A.find(x=>x.id===e.target.value); if(!a) return; $("#lg_id").value=a.id; LG.id=a.id;
-    if(s==="#lg_coord") $("#lg_head").value=""; else $("#lg_coord").value="";
-    $("#lg_selcard").innerHTML=`<div class="acc-grid">${card(a)}</div>`; $("#lg_pw").focus(); }));
-  $$("[data-acc]").forEach(b=>b.addEventListener("click",()=>{ LG.id=b.dataset.acc; $("#lg_id").value=b.dataset.acc; LG.err=""; $("#lg_pw").focus(); }));
 }
 
 /* =========================================================
@@ -2267,6 +2259,17 @@ function scenarioPanel(){
     <p class="small muted">كلمة المرور التجريبية لكل الحسابات: <b class="mono">${DEMO_PW}</b>. الطبيب والموظف يُضافان لقائمة المطابقة والتحويل، والمنسق ورئيس القسم يحلّان محل الحالي في قسمهما.</p>
   </div>`;
 }
+function accountsPanel(){
+  const A=accounts(), order=["coord","head","staff","pa","mgmt","quality","fadmin","sadmin"];
+  const dn=a=>a.depts?.length===1?(deptById(a.depts[0])?.name||""):(a.title||"");
+  const row=a=>`<tr><td class="mono" style="direction:ltr;text-align:start">${esc(a.id)}</td><td>${esc(a.name)}</td><td>${esc(dn(a))}</td></tr>`;
+  return `<div class="panel stack"><h2>حسابات الدخول التجريبية <small class="muted">(${A.length})</small></h2>
+    <p class="small muted">تظهر لمدير النظام الأعلى فقط. شاشة دخول الموظفين لا تعرض أي حساب: أعطِ كل مشارك رقم دخوله وكلمة المرور على ورقة. كلمة المرور التجريبية لكل الحسابات: <b class="mono">${DEMO_PW}</b></p>
+    ${order.map(r=>{ const L=A.filter(a=>a.role===r); if(!L.length) return ""; const nm=r==="coord"?"المنسقون (العام ومنسقو الأقسام)":ROLE_LB[r];
+      return `<details ${["coord","pa","mgmt","quality","fadmin","sadmin"].includes(r)&&L.length<12?"open":""}><summary><b>${esc(nm)}</b> <span class="muted small">(${L.length})</span></summary>
+      <table class="edit"><thead><tr><th>رقم الدخول</th><th>الاسم</th><th>القسم / الصفة</th></tr></thead><tbody>${L.map(row).join("")}</tbody></table></details>`; }).join("")}
+  </div>`;
+}
 function vSetup(app){
   const me=ME(), sup=isSuper(), fac=hospital(me.hospital||SU.qrHosp||homeHosp()?.id);
   if(!SU.qrHosp || !DATA.hospitals.some(h=>h.id===SU.qrHosp)) SU.qrHosp=homeHosp()?.id;
@@ -2302,6 +2305,7 @@ function vSetup(app){
       <div class="qrcard" style="max-width:340px"><b>${esc(qh.name)}</b><div class="qr" data-qr="${esc(facilityQR(qh))}"></div><span>لرفع شكوى أو مقترح أو إشادة، امسح الرمز</span><span class="tag mono">${esc(qh.code)}</span>
         ${BASE_URL?`<span class="small mono" style="direction:ltr;overflow-wrap:anywhere">${esc(facilityQR(qh))}</span>`:""}
         <div class="row" style="justify-content:center"><button class="btn sm out" type="button" data-lbl="a4">تنزيل A4 للحائط</button><button class="btn sm out" type="button" data-lbl="small">تنزيل صغير للطاولات</button></div></div></div>
+    ${sup?accountsPanel():""}
     ${scenarioPanel()}
     <div class="panel stack"><h2>إيميلات وهمية بنطاق تختاره</h2>
       <p class="small muted">يولّد إيميلات تجريبية لكل الأطباء والموظفين والأقسام على النطاق الذي تكتبه، مثل <span class="mono">drfahad@psmmcc.med.sa</span> و<span class="mono">peds.coord@psmmcc.med.sa</span> و<span class="mono">peds.head@psmmcc.med.sa</span>. الإيميلات الحقيقية المحددة لا تتغير، والإرسال لهذه العناوين يبقى محاكاة يظهر في «الجوال الافتراضي».</p>
@@ -2509,7 +2513,7 @@ function buildWorkbook(){
   add("تعليمات",[["تعليمات تحديث بيانات منصة استجابة"],[""],
     ["1. عدّل في الأوراق: المستشفيات، الأقسام والعيادات، الأطباء، الموظفون. لا تغيّر أسماء الأوراق ولا عناوين الأعمدة."],
     ["2. ورقة المستشفيات تضم كل المنشآت. الرمز مثل RYD-MC-01: رمز المدينة، نوع المنشأة (MC مدينة طبية، H مستشفى، CX مجمع طبي، PC عيادات شاملة، DS مستوصف طرفي)، ثم الرقم."],
-    ["3. رمز التذكرة حرف إلى ثلاثة أحرف إنجليزية يبدأ بها رقم كل تذكرة من المنشأة، مثل R-482915 (حرف المنشأة ثم 6 أرقام)، ولا يتكرر."],
+    ["3. رمز التذكرة حرف إلى ثلاثة أحرف إنجليزية يبدأ بها رقم كل تذكرة من المنشأة، مثل R-2026-000123 (حرف المنشأة، ثم السنة، ثم رقم تسلسلي من 6 خانات يبدأ من جديد كل سنة)، ولا يتكرر."],
     ["4. في ورقة الأقسام والعيادات: كل عيادة في صف، مع اسم قسمها الرئيسي. النوع: طبي أو مساند. الأسماء الإنجليزية اختيارية."],
     ["5. في ورقتي الأطباء والموظفين: اكتب اسم القسم والعيادة كما هما بالضبط في ورقة الأقسام والعيادات."],
     ["6. الرموز (رمز القسم، رمز العيادة، الرقم الوظيفي) أبقها كما هي للبيانات الموجودة، ويمكن تركها فارغة للإضافات الجديدة."],
@@ -2558,26 +2562,26 @@ function bindImport(){
 }
 /* ---------- examples for the standalone demo ---------- */
 function seedExamples(){
-  const day=864e5, T0=Date.now()+clockOffsetDays*day, iso=ms=>new Date(ms).toISOString();
+  const day=864e5, T0=Date.now()+clockOffsetDays*day, iso=ms=>new Date(ms).toISOString(), Y=new Date(T0).getFullYear();
   const mk=o=>{ const at=iso(T0-o.ago*day); return fixTicket({lang:"ar",hospital:"psmmc",createdAt:at,updatedAt:at,requester:"self",incidentTime:"",clinicNo:"",visitNo:"",files:[],triage:null,assignees:[],escalated:false,reply:null,rating:null,...o,
     events:(o.ev||[]).map(([d,by,action,note,pub,byId])=>({at:iso(T0-d*day),by,action,note:note||"",public:!!pub,...(byId?{byId}:{})}))}); };
   const ex=[
-    mk({id:"R-736104",ago:7,client:{nid:"1012345678",name:"سعد محمد (مثال)",mobile:"0500000001",isEmployee:"لا",sector:"القوات البرية"},requester:"other",patient:{name:"عمر سعد (مثال)",relation:"ابن",mrn:"3104452",age:"7",ageMonths:"",gender:"ذكر",visit:"مراجع للعيادات",child:true},dept:"peds",clinic:"peds-2",incidentDate:iso(T0-8*day).slice(0,10),incidentTime:"09:30",clinicNo:"PEDS-02",type:"شكوى",cat:"appt",sub:"تأخر الطبيب",people:[{role:"طبيب",name:"د فهد",matches:[{id:"D001",score:.98}]}],desc:"موعد ابني الساعة 9:30 في عيادة الحساسية، ودخلنا الساعة 11:15 بدون أي توضيح من العيادة عن سبب التأخير.",status:"closed",closedAt:iso(T0-3*day),dueAt:null,reopenUntil:iso(T0+4*day),assignees:[{kind:"staff",id:"D001",label:"د. فهد بن سعد العتيبي",done:true}],reply:{text:"عزيزنا المراجع، شكراً لتواصلك. تبين أن الطبيب استُدعي لحالة طارئة في الجناح. اعتمد القسم إبلاغ المراجعين بأي تأخير يتجاوز 30 دقيقة برسالة نصية.",at:iso(T0-3*day)},rating:{ok:true,comment:"شكراً على التوضيح",at:iso(T0-2*day)},
+    mk({id:`R-${Y}-000001`,ago:7,client:{nid:"1012345678",name:"سعد محمد (مثال)",mobile:"0500000001",isEmployee:"لا",sector:"القوات البرية"},requester:"other",patient:{name:"عمر سعد (مثال)",relation:"ابن",mrn:"3104452",age:"7",ageMonths:"",gender:"ذكر",visit:"مراجع للعيادات",child:true},dept:"peds",clinic:"peds-2",incidentDate:iso(T0-8*day).slice(0,10),incidentTime:"09:30",clinicNo:"PEDS-02",type:"شكوى",cat:"appt",sub:"تأخر الطبيب",people:[{role:"طبيب",name:"د فهد",matches:[{id:"D001",score:.98}]}],desc:"موعد ابني الساعة 9:30 في عيادة الحساسية، ودخلنا الساعة 11:15 بدون أي توضيح من العيادة عن سبب التأخير.",status:"closed",closedAt:iso(T0-3*day),dueAt:null,reopenUntil:iso(T0+4*day),assignees:[{kind:"staff",id:"D001",label:"د. فهد بن سعد العتيبي",done:true}],reply:{text:"عزيزنا المراجع، شكراً لتواصلك. تبين أن الطبيب استُدعي لحالة طارئة في الجناح. اعتمد القسم إبلاغ المراجعين بأي تأخير يتجاوز 30 دقيقة برسالة نصية.",at:iso(T0-3*day)},rating:{ok:true,comment:"شكراً على التوضيح",at:iso(T0-2*day)},
       ev:[[7,"العميل","إنشاء الطلب","",1],[6,"المنسق","تحويل إلى د. فهد بن سعد العتيبي","نرجو إفادتنا بمرئياتكم خلال ثلاثة أيام عمل.",0],[6,"النظام","الطلب قيد المراجعة لدى القسم المختص","",1],[4,"د. فهد بن سعد العتيبي","إفادة الموظف المعني","استُدعيت لحالة حساسية حادة في جناح الأطفال، ولم يُبلَّغ المراجعون. نعتذر عن ذلك.",0,"D001"],[3,"المنسق","إغلاق الطلب والرد على العميل","عزيزنا المراجع، شكراً لتواصلك. تبين أن الطبيب استُدعي لحالة طارئة في الجناح. اعتمد القسم إبلاغ المراجعين بأي تأخير يتجاوز 30 دقيقة برسالة نصية.",1],[2,"العميل","تقييم الرد: مُرضٍ","شكراً على التوضيح",1]]}),
-    mk({id:"R-415829",ago:5,client:{nid:"2098765432",name:"أحمد علي (مثال)",mobile:"0500000002",isEmployee:"لا",sector:"متقاعد"},patient:{name:"أحمد علي (مثال)",mrn:"3050117",age:"64",gender:"ذكر",visit:"مراجع للخدمات المساندة (الأشعة، المختبر، الصيدلية، العلاج الطبيعي…)",child:false},dept:"pharm",clinic:"pharm-1",incidentDate:iso(T0-5*day).slice(0,10),type:"شكوى",cat:"meds",sub:"عدم توفر الدواء",people:[{role:"صيدلي",name:"",matches:[]}],desc:"للمرة الثانية لا يتوفر دواء الضغط في الصيدلية الخارجية، وطُلب مني المراجعة بعد أسبوع.",status:"with_staff",assignees:[{kind:"staff",id:"E001",label:"أ. محمد بن سالم القحطاني",done:false}],dueAt:iso(T0-1*day),escalated:true,
+    mk({id:`R-${Y}-000002`,ago:5,client:{nid:"2098765432",name:"أحمد علي (مثال)",mobile:"0500000002",isEmployee:"لا",sector:"متقاعد"},patient:{name:"أحمد علي (مثال)",mrn:"3050117",age:"64",gender:"ذكر",visit:"مراجع للخدمات المساندة (الأشعة، المختبر، الصيدلية، العلاج الطبيعي…)",child:false},dept:"pharm",clinic:"pharm-1",incidentDate:iso(T0-5*day).slice(0,10),type:"شكوى",cat:"meds",sub:"عدم توفر الدواء",people:[{role:"صيدلي",name:"",matches:[]}],desc:"للمرة الثانية لا يتوفر دواء الضغط في الصيدلية الخارجية، وطُلب مني المراجعة بعد أسبوع.",status:"with_staff",assignees:[{kind:"staff",id:"E001",label:"أ. محمد بن سالم القحطاني",done:false}],dueAt:iso(T0-1*day),escalated:true,
       ev:[[5,"العميل","إنشاء الطلب","",1],[4,"المنسق","تحويل إلى أ. محمد بن سالم القحطاني","نرجو إفادتنا عن سبب عدم توفر الدواء وموعد توفره.",0],[4,"النظام","الطلب قيد المراجعة لدى القسم المختص","",1],[0.5,"النظام","تصعيد آلي لتجاوز المهلة","تجاوزت المرحلة الحالية (لدى الموظف المعني) مهلة 3 أيام عمل.",0]]}),
-    mk({id:"R-902376",ago:2,client:{nid:"1055544433",name:"منى خالد (مثال)",mobile:"0500000003",isEmployee:"نعم",sector:"الخدمات الصحية بوزارة الدفاع"},patient:{name:"منى خالد (مثال)",age:"35",gender:"أنثى",visit:"مرافق أو زائر",child:false},dept:"gsvc",clinic:"gsvc-2",incidentDate:iso(T0-2*day).slice(0,10),type:"مقترح",cat:"facil",sub:"المواقف",people:[{role:"القسم بشكل عام",name:"",matches:[]}],desc:"أقترح تخصيص مواقف قريبة من مبنى العيادات لكبار السن والحوامل، فالمسافة الحالية طويلة جداً.",status:"with_support",assignees:[{kind:"dept",id:"gsvc",label:"قسم الخدمات العامة",done:false}],dueAt:iso(T0+2*day),
+    mk({id:`R-${Y}-000003`,ago:2,client:{nid:"1055544433",name:"منى خالد (مثال)",mobile:"0500000003",isEmployee:"نعم",sector:"الخدمات الصحية بوزارة الدفاع"},patient:{name:"منى خالد (مثال)",age:"35",gender:"أنثى",visit:"مرافق أو زائر",child:false},dept:"gsvc",clinic:"gsvc-2",incidentDate:iso(T0-2*day).slice(0,10),type:"مقترح",cat:"facil",sub:"المواقف",people:[{role:"القسم بشكل عام",name:"",matches:[]}],desc:"أقترح تخصيص مواقف قريبة من مبنى العيادات لكبار السن والحوامل، فالمسافة الحالية طويلة جداً.",status:"with_support",assignees:[{kind:"dept",id:"gsvc",label:"قسم الخدمات العامة",done:false}],dueAt:iso(T0+2*day),
       ev:[[2,"العميل","إنشاء الطلب","",1],[1,"المنسق","تحويل إلى قسم الخدمات العامة","مقترح يخص المواقف، نرجو دراسته وإفادتنا.",0],[1,"النظام","الطلب لدى قسم الخدمات العامة","",1]]}),
-    mk({id:"R-608451",ago:1,client:{nid:"1033322211",name:"نوال سعيد (مثال)",mobile:"0500000004",isEmployee:"لا",sector:"قطاع حكومي آخر"},patient:{name:"نوال سعيد (مثال)",mrn:"3066931",age:"41",gender:"أنثى",visit:"منوم",ward:"جناح الباطنة 4",room:"412",child:false},dept:"mr",clinic:"mr-2",incidentDate:iso(T0-3*day).slice(0,10),type:"شكوى",cat:"leave",sub:"عدم أو تأخر إصدار إجازة مرضية أو إجازة مرافق",people:[{role:"موظفة إدارية",name:"",matches:[]},{role:"طبيب",name:"",matches:[]}],desc:"منومة منذ أربعة أيام ولم تصدر الإجازة المرضية حتى الآن، وجهة عملي تطلبها.",status:"ready",assignees:[{kind:"staff",id:"E009",label:"أ. نوف بنت سعد الشمري",done:true}],dueAt:iso(T0+1*day),
+    mk({id:`R-${Y}-000004`,ago:1,client:{nid:"1033322211",name:"نوال سعيد (مثال)",mobile:"0500000004",isEmployee:"لا",sector:"قطاع حكومي آخر"},patient:{name:"نوال سعيد (مثال)",mrn:"3066931",age:"41",gender:"أنثى",visit:"منوم",ward:"جناح الباطنة 4",room:"412",child:false},dept:"mr",clinic:"mr-2",incidentDate:iso(T0-3*day).slice(0,10),type:"شكوى",cat:"leave",sub:"عدم أو تأخر إصدار إجازة مرضية أو إجازة مرافق",people:[{role:"موظفة إدارية",name:"",matches:[]},{role:"طبيب",name:"",matches:[]}],desc:"منومة منذ أربعة أيام ولم تصدر الإجازة المرضية حتى الآن، وجهة عملي تطلبها.",status:"ready",assignees:[{kind:"staff",id:"E009",label:"أ. نوف بنت سعد الشمري",done:true}],dueAt:iso(T0+1*day),
       ev:[[1,"العميل","إنشاء الطلب","",1],[0.8,"المنسق","تحويل إلى أ. نوف بنت سعد الشمري","نرجو الإفادة عن سبب التأخير.",0],[0.8,"النظام","الطلب قيد المراجعة لدى القسم المختص","",1],[0.2,"أ. نوف بنت سعد الشمري","إفادة الموظف المعني","تأخر اعتماد الطبيب في النظام. صدرت الإجازة اليوم وأُرسلت إلى منصة صحتي.",0,"E009"]]}),
-    mk({id:"R-357092",ago:0.1,lang:"en",client:{nid:"2077788899",name:"Maria Santos (example)",mobile:"0500000005",isEmployee:"نعم",sector:"الخدمات الصحية بوزارة الدفاع"},requester:"other",patient:{name:"Lina Santos (example)",relation:"ابنة",mrn:"3209981",age:"9",ageMonths:"4",gender:"أنثى",visit:"مراجع للعيادات",child:true},dept:"peds",clinic:"peds-3",incidentDate:iso(T0-1*day).slice(0,10),type:"إشادة",cat:"thanks",sub:"شكر طبيب",people:[{role:"طبيبة",name:"Dr Noura",matches:[{id:"D002",score:.9}]},{role:"ممرضة",name:"",matches:[]}],desc:"I want to thank Dr. Noura and the clinic nurse for their care of my daughter and the clear explanation of her diabetes plan.",status:"new",dueAt:iso(T0+3*day),
+    mk({id:`R-${Y}-000006`,ago:0.1,lang:"en",client:{nid:"2077788899",name:"Maria Santos (example)",mobile:"0500000005",isEmployee:"نعم",sector:"الخدمات الصحية بوزارة الدفاع"},requester:"other",patient:{name:"Lina Santos (example)",relation:"ابنة",mrn:"3209981",age:"9",ageMonths:"4",gender:"أنثى",visit:"مراجع للعيادات",child:true},dept:"peds",clinic:"peds-3",incidentDate:iso(T0-1*day).slice(0,10),type:"إشادة",cat:"thanks",sub:"شكر طبيب",people:[{role:"طبيبة",name:"Dr Noura",matches:[{id:"D002",score:.9}]},{role:"ممرضة",name:"",matches:[]}],desc:"I want to thank Dr. Noura and the clinic nurse for their care of my daughter and the clear explanation of her diabetes plan.",status:"new",dueAt:iso(T0+3*day),
       ev:[[0.1,"العميل","إنشاء الطلب","",1]]}),
-    mk({id:"R-529147",ago:0.6,client:{nid:"1066611122",name:"عبدالرحمن ناصر (مثال)",mobile:"0500000006",isEmployee:"",sector:""},requester:"other",patient:{name:"ريان عبدالرحمن (مثال)",relation:"ابن",mrn:"3412290",age:"6",ageMonths:"",gender:"ذكر",visit:"مراجع للعيادات",child:true},dept:"peds",clinic:"peds-2",incidentDate:iso(T0-1*day).slice(0,10),incidentTime:"10:15",type:"شكوى",cat:"behav",sub:"سوء تعامل طبيب",people:[{role:"طبيب",name:"فهد العتيبي",matches:[{id:"D001",score:.95}]}],desc:"دخلنا العيادة بعد انتظار طويل، وكان الطبيب مستعجلاً ولم يشرح لنا خطة العلاج ولا نتائج تحليل الحساسية.",status:"new",dueAt:iso(T0+3*day),
+    mk({id:`R-${Y}-000005`,ago:0.6,client:{nid:"1066611122",name:"عبدالرحمن ناصر (مثال)",mobile:"0500000006",isEmployee:"",sector:""},requester:"other",patient:{name:"ريان عبدالرحمن (مثال)",relation:"ابن",mrn:"3412290",age:"6",ageMonths:"",gender:"ذكر",visit:"مراجع للعيادات",child:true},dept:"peds",clinic:"peds-2",incidentDate:iso(T0-1*day).slice(0,10),incidentTime:"10:15",type:"شكوى",cat:"behav",sub:"سوء تعامل طبيب",people:[{role:"طبيب",name:"فهد العتيبي",matches:[{id:"D001",score:.95}]}],desc:"دخلنا العيادة بعد انتظار طويل، وكان الطبيب مستعجلاً ولم يشرح لنا خطة العلاج ولا نتائج تحليل الحساسية.",status:"new",dueAt:iso(T0+3*day),
       ev:[[0.6,"العميل","إنشاء الطلب","",1]]})
   ];
   ex.forEach(x=>x.createdStamp=stampText(x.createdAt));
   mem.tickets={}; ex.forEach(x=>mem.tickets[x.id]=x); S.tickets=Object.values(mem.tickets);
-  mem.outbox={}; const m={id:"seed1",channel:"sms",to:"0500000005",body:I.en.sms.got(hospital("psmmc").nameEn,"R-357092","Esteja platform"),ticket:"R-357092",at:iso(T0-0.1*day),status:"sim"}; mem.outbox[m.id]=m; S.outbox=[m];
+  mem.outbox={}; const m={id:"seed1",channel:"sms",to:"0500000005",body:I.en.sms.got(hospital("psmmc").nameEn,`R-${Y}-000006`,"Esteja platform"),ticket:`R-${Y}-000006`,at:iso(T0-0.1*day),status:"sim"}; mem.outbox[m.id]=m; S.outbox=[m];
   persist();
 }
 
