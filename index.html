@@ -696,7 +696,7 @@ async function saveSettings(patch,what){ const next={...S.settings,...patch}; if
 /* old-format numbers (R-7KQ3P, EST-20261103-9265) move to the new format once; the old number stays searchable */
 async function migrateIds(){
   const taken=[];
-  for(const tk of S.tickets.filter(x=>!isNewId(x.id)).sort((a,b)=>String(a.createdAt).localeCompare(String(b.createdAt)))){
+  for(const tk of S.tickets.filter(x=>!isNewId(x.id) && !PREV_RE.test(x.id||"")).sort((a,b)=>String(a.createdAt).localeCompare(String(b.createdAt)))){
     const h=hospital(tk.hospital), yr=new Date(tk.createdAt||Date.now()).getFullYear(), next=seqId(h.prefix||"E",yr,taken); let nid=next(1), k=1;
     while(S.tickets.some(x=>x.id===nid) && k<50){ nid=next(++k); } taken.push(nid);
     const x=await getTicket(tk.id); if(!x) continue;
@@ -806,7 +806,8 @@ function ME(){
   const a=accounts().find(x=>x.id===SESS.id); return a||null;
 }
 const meName = () => ME()?.name || "زائر";
-const meRoleLb = () => { const m=ME(); return m?(m.demo?"وضع العرض":ROLE_LB[m.role]):""; };
+const roleLbOf = a => a.role==="coord" && (a.id==="C-ALL" || (a.depts||[]).length===DATA.depts.length) ? "المنسق العام" : ROLE_LB[a.role];
+const meRoleLb = () => { const m=ME(); return m?(m.demo?"وضع العرض":roleLbOf(m)):""; };
 const myTabs = () => { const m=ME(); if(!m) return ["client","track"]; if(m.demo) return ALL_TABS; return ["client","track",...ROLE_TABS[m.role]]; };
 const canSee = r => myTabs().includes(r);
 const isSuper = () => { const m=ME(); return !!m && (m.demo || m.role==="sadmin"); };
@@ -827,7 +828,7 @@ function applyBrand(){
   const L=I[en?"en":"ar"], tabs=myTabs();
   $("#roles").innerHTML=Object.entries(L.nav).filter(([k])=>tabs.includes(k)).map(([k,v])=>`<a href="#${k}" class="${k==="client"?"primary":""}" ${k===route?'aria-current="page"':""}>${v}</a>`).join("");
   $("#langBtn").hidden=!isClientRoute(); $("#langBtn").textContent=I[LANG].langBtn;
-  $("#acct").innerHTML = me ? `<span class="acct-chip"><b>${esc(me.name)}</b><span>${esc(me.demo?me.title:ROLE_LB[me.role])}</span></span>${me.demo?"":`<button class="btn sm" id="signOut" type="button">${en?"Sign out":"خروج"}</button>`}`
+  $("#acct").innerHTML = me ? `<span class="acct-chip"><b>${esc(me.name)}</b><span>${esc(me.demo?me.title:roleLbOf(me))}</span></span>${me.demo?"":`<button class="btn sm" id="signOut" type="button">${en?"Sign out":"خروج"}</button>`}`
     : (route==="login"?"":`<a class="btn sm out" href="#login">${L.staffLogin}</a>`);
   $("#signOut")?.addEventListener("click",()=>{ signOut(); toast("تم تسجيل الخروج"); location.hash="#client"; applyBrand(); render(); });
   $("#demoTitle").textContent=L.demoTitle; $("#demoText").textContent=STANDALONE?L.demoTextSA:L.demoText; $("#phoneLbl").textContent=L.phone;
@@ -1715,7 +1716,9 @@ function readCC(n,tk){ const d=deptById(tk.dept), out=[]; if($(`#cc${n}_head`)?.
   ($(`#cc${n}_x`)?.value||"").split(/[\s,،]+/).map(x=>x.trim().toLowerCase()).filter(x=>/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(x)).forEach(x=>out.push(x)); return [...new Set(out.filter(Boolean))]; }
 function bindDetail(tk,mode){
   const st=mode==="pa"?PA:CO, who=mode==="pa"?"شؤون المرضى":"المنسق";
-  const upd=async fn=>{ const x=await getTicket(tk.id), at=now().toISOString(); fn(x,at); x.updatedAt=at; await saveTicket(x); return x; };
+  const upd=async fn=>{ let x=await getTicket(tk.id); if(!x){ const cur=S.tickets.find(t=>t.id!==tk.id && (t.legacyIds||[]).includes(tk.id)); if(cur) x=await getTicket(cur.id); }
+    if(!x){ toast("تعذّر حفظ الإجراء: الطلب غير موجود بهذا الرقم. حدّث الصفحة وأعد المحاولة."); throw new Error("ticket not found: "+tk.id); }
+    const at=now().toISOString(); fn(x,at); x.updatedAt=at; await saveTicket(x); return x; };
   $$("[data-open]").forEach(b=>b.addEventListener("click",()=>{ st.sel=b.dataset.open; st.act=null; st.pick=null; render(); scrollTo(0,0); }));
   $$("details.act").forEach(d=>d.addEventListener("toggle",()=>{ if(!d.isConnected) return; if(d.open){ st.act=d.dataset.act; $$("details.act").forEach(o=>{ if(o!==d) o.open=false; }); } else if(st.act===d.dataset.act) st.act=""; }));
   $$("[data-pick]").forEach(b=>b.addEventListener("click",()=>{ st.pick=b.dataset.pick; st.act="fwd"; render(); setTimeout(()=>$("#co_fwd")?.scrollIntoView({block:"center",behavior:"smooth"}),50); }));
